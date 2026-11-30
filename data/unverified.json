@@ -1,0 +1,4116 @@
+{
+ "items": {
+  "CVE-2025-65586": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "CVE-2025-65586"
+   ],
+   "key": "CVE-2025-65586",
+   "kind": "pending_cve",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "vendor",
+     "org": "microsoft",
+     "org_name": "Microsoft Security Response Center",
+     "published": "2026-11-16T22:32:17Z",
+     "syndicated_of": null,
+     "title": null,
+     "type": "vendor_advisory",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-65586"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "microsoft"
+   ],
+   "status": "unverified",
+   "title": null,
+   "zero_day_reported": false
+  },
+  "CVE-2026-120705": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": true,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "CVE-2026-120705"
+   ],
+   "key": "CVE-2026-120705",
+   "kind": "pending_cve",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "government",
+     "org": "cisa",
+     "org_name": "CISA Known Exploited Vulnerabilities",
+     "published": "2026-11-27T00:00:00Z",
+     "syndicated_of": null,
+     "title": "OSGeo GeoServer XML Injection Vulnerability",
+     "type": "kev",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "government",
+     "org": "cisa",
+     "org_name": "CISA Cybersecurity Advisories",
+     "published": "2026-11-27T12:00:00Z",
+     "syndicated_of": null,
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "type": "mention",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "thehackernews.com",
+     "org_name": "The Hacker News",
+     "published": "2026-11-25T12:48:54Z",
+     "syndicated_of": null,
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "type": "mention",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    }
+   ],
+   "severity": null,
+   "source_count": 2,
+   "sources": [
+    "cisa",
+    "thehackernews.com"
+   ],
+   "status": "unverified",
+   "title": "OSGeo GeoServer XML Injection Vulnerability",
+   "zero_day_reported": false
+  },
+  "CVE-2026-129243": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": true,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "CVE-2026-129243"
+   ],
+   "key": "CVE-2026-129243",
+   "kind": "pending_cve",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "government",
+     "org": "cisa",
+     "org_name": "CISA Known Exploited Vulnerabilities",
+     "published": "2026-11-27T00:00:00Z",
+     "syndicated_of": null,
+     "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+     "type": "kev",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "government",
+     "org": "cisa",
+     "org_name": "CISA Cybersecurity Advisories",
+     "published": "2026-11-27T12:00:00Z",
+     "syndicated_of": null,
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "type": "mention",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "thehackernews.com",
+     "org_name": "The Hacker News",
+     "published": "2026-11-25T12:48:54Z",
+     "syndicated_of": null,
+     "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+     "type": "mention",
+     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+    }
+   ],
+   "severity": null,
+   "source_count": 2,
+   "sources": [
+    "cisa",
+    "thehackernews.com"
+   ],
+   "status": "unverified",
+   "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "zero_day_reported": false
+  },
+  "GHSA-47w9-6r3f-938g": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-48q5-w887-33wv\n\n### Summary\n\nInstance snapshots ignore the `restricted.containers.lowlevel=block` setting;\nallowing for arbitrary command execution on the Incus server by abusing\nlowlevel hooks such as `raw.lxc` and `raw.qemu`.\n\n\n### Details\n\nInstance snapshots ignore the `restricted.containers.lowlevel=block` setting;\nallowing for arbitrary command execution on the Incus server by abusing\nlowlevel hooks such as `raw.lxc` and `raw.qemu`.\n\nAs snapshots can be moved from one server to another, a malicious\ninstance+snapshot can be crafted locally, moved to a restricted project\nand the snapshot restored for arbitrary command execution.\n\nIn practice, this allows a malicious actor to execute arbitrary commands\non the host with root privileges.\n\n\n### PoC\n\n```\n# remote, restricted\nincus project set rem:project restricted.true\nincus project set rem:project restricted.containers.lowlevel=block\n\n# locally, unrestricted project\nin",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-47w9-6r3f-938g"
+   ],
+   "key": "GHSA-47w9-6r3f-938g",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:51:26Z",
+     "syndicated_of": null,
+     "title": "LXD has restricted project bypass leading to arbitrary command execution",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-47w9-6r3f-938g"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has restricted project bypass leading to arbitrary command execution",
+   "zero_day_reported": false
+  },
+  "GHSA-4rj4-rcrq-gr92": {
+   "affected": [
+    {
+     "fixed": "2.22.15",
+     "product": "safari-mcp",
+     "source": "ghsa",
+     "vendor": "npm",
+     "versions": [
+      "< 2.22.15"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": null,
+   "description": "### Impact\n\nSixteen places in `safari.js` placed a tool argument inside a single-quoted JavaScript string literal and escaped the single quote without first escaping backslashes. An argument containing a backslash followed by a quote therefore closed the literal, and the rest of the argument ran as JavaScript in the page.\n\nSeven of the affected arguments belong to read-only tools that are exempt from the tab-ownership check: `filter` in `safari_network_details` and `safari_extract_links`, `level` in `safari_console_filter`, `selector` in `safari_snapshot`, `safari_accessibility_snapshot` and `safari_extract_tables`, and `dbName` / `storeName` in `safari_get_indexed_db`. An MCP client limited to read-only tools (with `safari_evaluate` and `safari_run_script` excluded from its allowlist) could still run arbitrary page JavaScript through them, including in a tab the session does not own. The other affected arguments are `ref` in `safari_select_option`, `safari_react_select_set` and `safar",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-4rj4-rcrq-gr92"
+   ],
+   "key": "GHSA-4rj4-rcrq-gr92",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-19T22:17:05Z",
+     "syndicated_of": null,
+     "title": "Safari MCP: JavaScript injection through single-quoted tool arguments (backslash not escaped)",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-4rj4-rcrq-gr92"
+    }
+   ],
+   "severity": "MEDIUM",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Safari MCP: JavaScript injection through single-quoted tool arguments (backslash not escaped)",
+   "zero_day_reported": false
+  },
+  "GHSA-6856-87hx-p5x7": {
+   "affected": [
+    {
+     "fixed": "17.3.4",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 17.2.0-preview-20220301-01, < 17.3.0"
+     ]
+    },
+    {
+     "fixed": "17.3.4",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.3.1"
+     ]
+    },
+    {
+     "fixed": "17.3.4",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.3.2"
+     ]
+    },
+    {
+     "fixed": "17.3.4",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.3.3"
+     ]
+    },
+    {
+     "fixed": "17.8.1",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.8.0"
+     ]
+    },
+    {
+     "fixed": "17.11.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.11.0"
+     ]
+    },
+    {
+     "fixed": "17.11.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.11.1"
+     ]
+    },
+    {
+     "fixed": "17.12.1",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.12.0"
+     ]
+    },
+    {
+     "fixed": "17.14.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.14.0"
+     ]
+    },
+    {
+     "fixed": "17.14.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.14.1"
+     ]
+    },
+    {
+     "fixed": "18.0.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.0.0"
+     ]
+    },
+    {
+     "fixed": "18.0.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.0.1"
+     ]
+    },
+    {
+     "fixed": "18.7.1",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.7.0"
+     ]
+    },
+    {
+     "fixed": "18.10.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.10.0"
+     ]
+    },
+    {
+     "fixed": "18.10.2",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.10.1"
+     ]
+    },
+    {
+     "fixed": "18.11.1",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.11.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.5.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.6.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.6.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.6.2"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.6.3"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.7.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.7.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.7.2"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.9.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.10.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.13.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.3.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.4.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.5.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.5.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.6.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.8.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.8.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 18.9.0"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.0-preview-20220707-01"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.0-preview-20220726-02"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.0-preview-20221003-03"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.4.0-release-20220926-01"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.5.0-preview-20221003-04"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.5.0-preview-20221221-03"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.6.0-preview-20230223-05"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.7.0-preview-23364-03"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.7.0-preview.23280.1"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.8.0-preview-23371-04"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.8.0-preview-23424-02"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.8.0-release-23468-02"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.9.0-preview-23503-02"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.9.0-preview-23531-01"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.9.0-preview-23577-04"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.9.0-release-23619-01"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.10.0-preview-24080-01"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.10.0-release-24177-07"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.11.0-release-24352-06"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.11.0-release-24373-02"
+     ]
+    },
+    {
+     "fixed": null,
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.14.0-preview-25107-01"
+     ]
+    },
+    {
+     "fixed": "17.3.4",
+     "product": "Microsoft.TestPlatform.CLI",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      "= 17.3.0"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 6.5,
+   "description": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nThe VSTest artifact postprocessor can consume a forged `executionComplete.json` from another local user and execute attacker-controlled output handling.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/517\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** High\n- **Score:** 7.5 (base score)\n- **Vector:** `CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C`\n- **Weakness:** CWE-284\n\n## Affected Platforms\n\n- **Platforms:** Windows, Linux, macOS\n- **Architectures:** All\n\n## <a name=\"affected-packages\"></a>Affected Packages\n\nThe tables list affected versions of Microsoft.TestPlatform.CLI and their patched versions. The VSTest CLI is also bundled in the .NET SDK; SDK versions are listed separately below. Updating a separa",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-6856-87hx-p5x7"
+   ],
+   "key": "GHSA-6856-87hx-p5x7",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-11T00:39:12Z",
+     "syndicated_of": null,
+     "title": "Microsoft Security Advisory CVE-2026-105544 - .NET Elevation of Privilege Vulnerability",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-6856-87hx-p5x7"
+    }
+   ],
+   "severity": "MEDIUM",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Microsoft Security Advisory CVE-2026-105544 - .NET Elevation of Privilege Vulnerability",
+   "zero_day_reported": false
+  },
+  "GHSA-7m8x-x364-m26j": {
+   "affected": [
+    {
+     "fixed": "2.31.0-beta.1",
+     "product": "signalk-server",
+     "source": "ghsa",
+     "vendor": "npm",
+     "versions": [
+      "< 2.31.0-beta.1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 5.3,
+   "description": "### Summary\n\nAn unauthenticated WebSocket client can subscribe to the log path and receive buffered server logs.\n\nWebSocket connections are intentionally permitted before authentication because login occurs over the WebSocket connection. However, the log subscription path does not enforce an authorization check.\n\n`processSubscribe` handles subscriptions to the log path separately, without applying access control:\n\n```ts\nif (\n  Array.isArray(msg.subscribe) &&\n  msg.subscribe.length > 0 &&\n  msg.subscribe[0].path === 'log'\n) {\n  if (!spark.logUnsubscribe) {\n    spark.logUnsubscribe = startServerLog(app, spark)\n  }\n} else {\n  // normal subscriptions go through subscriptionmanager, which applies\n  // securityStrategy.filterReadDelta\n}\n```\n\n`startServerLog` then replays the whole buffer to that socket:\n\n```ts\napp.logging.getLog().forEach((log) => {\n  spark.write({ type: 'LOG', data: log })\n})\n```\n\nThe asymmetry is inside this one file. Writes are gated by `securityStrategy.shouldAllowWrite`",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-7m8x-x364-m26j"
+   ],
+   "key": "GHSA-7m8x-x364-m26j",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-12T19:14:00Z",
+     "syndicated_of": null,
+     "title": "Signal K Server: Buffered logs exposed to unauthenticated WebSocket clients",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-7m8x-x364-m26j"
+    }
+   ],
+   "severity": "MEDIUM",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Signal K Server: Buffered logs exposed to unauthenticated WebSocket clients",
+   "zero_day_reported": false
+  },
+  "GHSA-7mr3-28h5-m5vx": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 7.7,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-64f3-v33m-w89f\n\n### Summary\n\nMissing authorization checks exist for custom volume copying where an attacker knowing the name of a project that they don't have access to and the name of a custom volume in that project can copy the custom volume to a new project. This issue could allow an attacker to access secrets in custom volumes they are not authorized to access.\n\n### Details\n\nThe storage volume creation handler authorizes creation in the target project, then passes `req.Source.Project` into the custom-volume copy path without checking that the caller can view the source volume. `req.Source.Project` is the attacker-controlled field. It is resolved to a storage volume project name and passed directly to `CreateCustomVolumeFromCopy`. No `allowPermission` or entitlement check (e.g. `CanView` on the source volume) is performed.\n\nFrom my understanding, the copy must occur on the same server. However, once the copy has bee",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-7mr3-28h5-m5vx"
+   ],
+   "key": "GHSA-7mr3-28h5-m5vx",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:51:16Z",
+     "syndicated_of": null,
+     "title": "LXD has project restriction bypass for custom volume copy across projects ",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-7mr3-28h5-m5vx"
+    }
+   ],
+   "severity": "HIGH",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has project restriction bypass for custom volume copy across projects ",
+   "zero_day_reported": false
+  },
+  "GHSA-9j25-mm2h-2f76": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260626085134-124f90100640",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260626085134-124f90100640"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-48q5-w887-33wv\n\n### Summary\n\nThe `record-output` parameter of the `/instances/$name/exec` endpoint\nstores the output of the command in the `exec-output` directory of the\ninstance. If `exec-output` is a symlink, file named `exec_UUID.stdout`\nand `exec_UUID.stderr` can be written to an arbitrary location where\nthe `.stdout` file will contain arbitrary content. This behavior can be\nabused for arbitrary command execution.\n\n\n### Details\n\nWhen an image is unpacked, top-level symlinks are extracted as is;\nallowing for `exec-output` to be placed on disk. In `instance_exec.go`,\n`os.Mkdir` continues of `exec-output` exists and `os.OpenFile` follows\nthe `exec-output` symlink.\n\n\n### PoC\n\nBelow, we place the `exec_UUID.stdout` file in `/etc/cron.d` on\nthe host for arbitrary command execution.\n\n```\n#!/bin/sh\n# usage: $0 existing-imagefp\nset -eu\n\nbasefp=\"${1}\"\n\ndie() {\n        printf '%s' \"${@}\" >&2\n        exit 1\n}\n\ncommand -v curl ",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-9j25-mm2h-2f76"
+   ],
+   "key": "GHSA-9j25-mm2h-2f76",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T18:45:51Z",
+     "syndicated_of": null,
+     "title": "LXD has arbitrary file write on host via `exec-output` symlink in crafted image",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-9j25-mm2h-2f76"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has arbitrary file write on host via `exec-output` symlink in crafted image",
+   "zero_day_reported": false
+  },
+  "GHSA-9ppr-wfw9-xvr2": {
+   "affected": [
+    {
+     "fixed": "0.6.1",
+     "product": "github.com/tinfoil-factory/netfoil",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      ">= 0.3.0, < 0.6.1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": null,
+   "description": "### Summary\nTTL was not decremented, so stale records would continue to be served.",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-9ppr-wfw9-xvr2"
+   ],
+   "key": "GHSA-9ppr-wfw9-xvr2",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-03T16:48:29Z",
+     "syndicated_of": null,
+     "title": "Netfoil doesn't decrement TTL",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-9ppr-wfw9-xvr2"
+    }
+   ],
+   "severity": "MEDIUM",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Netfoil doesn't decrement TTL",
+   "zero_day_reported": false
+  },
+  "GHSA-fmc8-p6q7-75cc": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from  https://github.com/lxc/incus/security/advisories/GHSA-v6mj-8pf4-hhw4\n\n### Summary\n\nImproper validation of user-provided backup compression algorithm leads to\nargument injection in the constructed command line. This leads to an\narbitrary file write on the host, possibly leading to arbitrary command\nexecution.\n\n\n### Details\n\nIncus validates `compression_algorithm` by parsing it into fields and checking\nonly the first token against an allowlist:\n\n```go\nfields, err := shellquote.Split(value)\n...\nif !slices.Contains([]string{\"bzip2\", \"gzip\", \"lz4\", \"lzma\", \"pigz\", \"pzstd\", \"pxz\", \"tar2sqfs\", \"xz\", \"zstd\"}, fields[0]) {\n    return fmt.Errorf(\"Compression algorithm %q isn't currently supported\", fields[0])\n}\n_, err = exec.LookPath(fields[0])\n```\n\nExtra arguments are not rejected. `compressFile()` then prepends `-c` and\npasses the remaining user-supplied fields to the compressor:\n\n```go\nargs := []string{\"-c\"}\nif len(fields) > 1 {\n    args = append(args, fields[1:]...)\n}\ncmd := e",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-fmc8-p6q7-75cc"
+   ],
+   "key": "GHSA-fmc8-p6q7-75cc",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:36:37Z",
+     "syndicated_of": null,
+     "title": "LXD has argument injection in backup compression algorithm leading to AFW and ACE",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-fmc8-p6q7-75cc"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has argument injection in backup compression algorithm leading to AFW and ACE",
+   "zero_day_reported": false
+  },
+  "GHSA-j656-3hf2-fvjc": {
+   "affected": [
+    {
+     "fixed": "0.22.6",
+     "product": "@bytebase/dbhub",
+     "source": "ghsa",
+     "vendor": "npm",
+     "versions": [
+      "< 0.22.6"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": null,
+   "description": "The read-only mode can be bypassed on the MySQL and MariaDB connectors. In read-only mode a caller can still execute arbitrary write and DDL statements (for example DROP TABLE), which defeats the protection that read-only mode is meant to provide when a database is exposed to an AI agent.\n\nRoot cause\n\nThe problem is a mismatch between how DBHub's SQL parser handles single-line comments and how MySQL and MariaDB actually parse them.\n\nIn src/utils/sql-parser.ts, scanSingleLineComment treats \"--\" as the start of a comment no matter what character follows it. MySQL and MariaDB only begin a \"--\" comment when the two dashes are followed by whitespace, a control character, or the end of the line. Otherwise the dashes are read as two minus signs and the rest of the line is ordinary SQL.\n\nThe read-only check in src/tools/execute-sql.ts splits the input and validates each statement with isReadOnlySQL, but the connector then executes the original, unmodified string. The MySQL and MariaDB connecto",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-j656-3hf2-fvjc"
+   ],
+   "key": "GHSA-j656-3hf2-fvjc",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-02T17:57:51Z",
+     "syndicated_of": null,
+     "title": "DBHub: MySQL and MariaDB comment interpretation bypasses read-only SQL validation",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-j656-3hf2-fvjc"
+    }
+   ],
+   "severity": "MEDIUM",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "DBHub: MySQL and MariaDB comment interpretation bypasses read-only SQL validation",
+   "zero_day_reported": false
+  },
+  "GHSA-jp3c-6v3g-mpxv": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260719225207-c76316d4aa82",
+     "product": "github.com/insomniacslk/dhcp",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      ">= 0.0.0-20190522091526-5dce45b2b680, < 0.0.0-20260719225207-c76316d4aa82"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": null,
+   "description": "In github.com/insomniacslk/dhcp/dhcpv4/nclient4, BroadcastRawUDPConn.ReadFrom does not validate that the IPv4 payload length is sufficient to hold a UDP header before calculating the DHCP payload length. A frame with an IPv4 total-length field specifying fewer than eight payload bytes results in a negative DHCP length, causing a panic in buf.Consume due to a negative slice bound.",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-jp3c-6v3g-mpxv"
+   ],
+   "key": "GHSA-jp3c-6v3g-mpxv",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-24T21:13:37Z",
+     "syndicated_of": null,
+     "title": "github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload length",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-jp3c-6v3g-mpxv"
+    }
+   ],
+   "severity": "HIGH",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload length",
+   "zero_day_reported": false
+  },
+  "GHSA-jpf8-86f3-wp38": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260203144152-d1c8ba15d160",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260203144152-d1c8ba15d160"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-vxp5-584q-c479\n\n### Summary\n\nA specially crafted image can be used to read or create/write arbitrary\nfiles on the host; possibly leading to arbitrary command execution.\n\n\n### Details\n\nFor container images, `internal/server/storage/utils.go` calls\n`archive.Unpack(imageFile, destPath, ...)`. The tar extraction path in\n`shared/archive/archive.go` excludes device nodes, but it does not\nreject a top-level `templates` symlink.\n\nIn practice, this allows a malicious actor to access an arbitrary\ndirectory and edit arbitrary files in it.\n\n\n### PoC\n\nBelow, we map the templates directory to `/etc/cron.d` on the host, but\nit can be mapped anywhere. We then create a cronjob to run `id` as root.\n\n```\n#!/bin/sh\nset -eu\n\ntmpdir=$(mktemp -d)\ncleanup() {\n    rm -rf \"${tmpdir}\"\n}\ntrap cleanup EXIT INT QUIT TERM HUP\n\nmkdir -p \"${tmpdir}/img/rootfs\"\nln -s /etc/cron.d \"${tmpdir}/img/templates\"\ncat<<__EOF__>\"${tmpdir}/img/metadata.yaml\"\narchi",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-jpf8-86f3-wp38"
+   ],
+   "key": "GHSA-jpf8-86f3-wp38",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T18:53:57Z",
+     "syndicated_of": null,
+     "title": "LXD has arbitrary file read+write on host via templates/ symlink in malicious image",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-jpf8-86f3-wp38"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has arbitrary file read+write on host via templates/ symlink in malicious image",
+   "zero_day_reported": false
+  },
+  "GHSA-m3qr-fvp4-78xj": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260615165136-bb7d9761ad98",
+     "product": "github.com/basekick-labs/arc",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260615165136-bb7d9761ad98"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": null,
+   "description": "## Summary\n\nArc exposes `GET /api/v1/logs` without authentication even when authentication is enabled by default. The route is registered before the global Fiber authentication middleware, and the handler returns recent buffered application logs without performing its own authorization check.\n\n## Details\n\nArc applies the global auth middleware after calling `server.RegisterRoutes()`:\n\n- `cmd/arc/main.go:1598-1599` registers base routes via `server.RegisterRoutes()`.\n- `cmd/arc/main.go:1601-1618` configures and installs `auth.NewMiddleware(...)` later.\n\n`server.RegisterRoutes()` registers `GET /api/v1/logs` as a base route:\n\n- `internal/api/server.go:164-183` registers base health, metrics, and logs routes, including `s.app.Get(\"/api/v1/logs\", s.logsHandler)`.\n\nThe logs handler returns buffered logs without checking authentication or authorization:\n\n- `internal/api/server.go:537-567` parses `limit`, `level`, and `since_minutes`, reads `logger.GetBuffer().GetRecent(...)`, and returns JSO",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-m3qr-fvp4-78xj"
+   ],
+   "key": "GHSA-m3qr-fvp4-78xj",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-03T16:29:38Z",
+     "syndicated_of": null,
+     "title": "Arc has unauthenticated application log disclosure via `/api/v1/logs`",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-m3qr-fvp4-78xj"
+    }
+   ],
+   "severity": "LOW",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Arc has unauthenticated application log disclosure via `/api/v1/logs`",
+   "zero_day_reported": false
+  },
+  "GHSA-p3jp-9v83-76w9": {
+   "affected": [
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.DotNet.ILCompiler",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.LLVM.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "8.0.33",
+     "product": "Microsoft.NETCore.App.Runtime.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 8.0.0, < 8.0.33"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.DotNet.ILCompiler",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "9.0.22",
+     "product": "Microsoft.NETCore.App.Runtime.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 9.0.0, < 9.0.22"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.DotNet.ILCompiler",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "10.0.14",
+     "product": "Microsoft.NETCore.App.Runtime.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 10.0.0, < 10.0.14"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.DotNet.ILCompiler",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.NativeAOT.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1.26104.118, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.android-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.android-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.android-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.android-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.browser-wasm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.ios-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.iossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.iossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-bionic-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.linux-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.maccatalyst-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.maccatalyst-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.osx-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.osx-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.tvos-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.tvossimulator-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.tvossimulator-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.win-x64",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    },
+    {
+     "fixed": "11.0.0-rc.3.26522.148",
+     "product": "Microsoft.NETCore.App.Runtime.win-x86",
+     "source": "ghsa",
+     "vendor": "nuget",
+     "versions": [
+      ">= 11.0.0-preview.1, < 11.0.0-rc.3.26522.148"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 8.1,
+   "description": "## Executive summary\n\nA buffer overflow vulnerability exists in the Brotli decompression library used by .NET. This vulnerability may allow an unauthenticated attacker to read or corrupt process memory. This could lead to information disclosure, denial of service, or elevation of privilege.\n\nASP.NET Core and HttpClient do not automatically decompress Brotli data in their default configurations. Applications are exposed when they enable Brotli decompression or explicitly use Brotli decompression APIs to process attacker-controlled data, as described below. .NET Framework is not affected.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/494\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** High\n- **Score:** 8.1\n- **Vector:** `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C`\n- **Weakness:** CWE-787 (Out-of-bounds Write)\n\n## Affected Platforms\n\n- **Platforms:** All\n- **Architectures:** All\n\n## Mitigations\n\nASP.NET Co",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-p3jp-9v83-76w9"
+   ],
+   "key": "GHSA-p3jp-9v83-76w9",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-03T17:33:48Z",
+     "syndicated_of": null,
+     "title": "Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-p3jp-9v83-76w9"
+    }
+   ],
+   "severity": "HIGH",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "Microsoft Security Advisory CVE-2026-111497 - .NET Brotli Decoder Out-of-bounds Write Vulnerability",
+   "zero_day_reported": false
+  },
+  "GHSA-pjff-c2wc-f6jm": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-f6m5-xw2g-xc4x\n\n### Summary\n\nAn arbitrary file write exists in the Incus client when a malicious image\nserver returns a crafted `Incus-Image-Hash` header. This can lead to\narbitrary command execution as root on the server.\n\n\n### Details\n\n- `cmd/incusd/images.go:611-684` handles `source.type=url` by HEADing the user-supplied URL, reading `Incus-Image-Hash` and `Incus-Image-URL`, and passing them to `imageDownload()` as `Alias`\n and `Server`.\n- `cmd/incusd/daemon_images.go:91-92` defaults `fp` to the caller-controlled alias string.\n- `cmd/incusd/daemon_images.go:333-335` builds `destName := filepath.Join(destDir, fp)`.\n- `cmd/incusd/daemon_images.go:469-523` enters the `direct` protocol branch, opens `destName` with `os.Create()`, and copies the HTTP response into that file.\n- `cmd/incusd/daemon_images.go:528-532` validates the SHA-256 only after the file has already been created and populated.\n- `cmd/incusd/daemon_image",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-pjff-c2wc-f6jm"
+   ],
+   "key": "GHSA-pjff-c2wc-f6jm",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:36:55Z",
+     "syndicated_of": null,
+     "title": "LXD has arbitrary file write on client due to trusted image hash",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-pjff-c2wc-f6jm"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has arbitrary file write on client due to trusted image hash",
+   "zero_day_reported": false
+  },
+  "GHSA-qx75-2p3r-pwm5": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 7.7,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-c9f5-j9c3-mhrg\n\n### Summary\nMissing authorization checks exist for instance copying where an attacker knowing the name of a project that they don't have access to and the name of an instance in that project can copy the instance to a new project. This issue could allow an attacker to access secrets in instances they are not authorized to access.\n\n### Details\n`cmd/incusd/instances.go` authorizes `POST /1.0/instances` against the target project. In the copy path, `cmd/incusd/instances_post.go` then loads the source instance from `req.Source.Project` without checking whether the caller can view that source instance.\n\nFrom my understanding, the copy must occur on the same server. However, once the copy has been done, nothing prevents a malicious actor from moving the instance to another server.\n\n### PoC\n\n#### Setup\n\nWe assume the target server is remotely accessible and a user/certificate has been added.\n\n```\n# create a ne",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-qx75-2p3r-pwm5"
+   ],
+   "key": "GHSA-qx75-2p3r-pwm5",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:51:00Z",
+     "syndicated_of": null,
+     "title": "LXD has project restriction bypass in instance copy across projects ",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-qx75-2p3r-pwm5"
+    }
+   ],
+   "severity": "HIGH",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has project restriction bypass in instance copy across projects ",
+   "zero_day_reported": false
+  },
+  "GHSA-vghh-5rfx-xhq8": {
+   "affected": [
+    {
+     "fixed": "0.0.0-20260630083100-c5184be310b1",
+     "product": "github.com/canonical/lxd",
+     "source": "ghsa",
+     "vendor": "go",
+     "versions": [
+      "< 0.0.0-20260630083100-c5184be310b1"
+     ]
+    }
+   ],
+   "attention": false,
+   "cvss": 9.9,
+   "description": "Reported from https://github.com/lxc/incus/security/advisories/GHSA-2q3f-q5pq-g8wv\n\n### Summary\n\nA specially crafted image can be used to read or create/write arbitrary files on the host; possibly leading to arbitrary command execution.\n\n\n### Details\n\nIncus validates an image as soon as it sees a normal `metadata.yaml` and\na `rootfs/` entry, but full extraction can later process a duplicate top-level\n`rootfs` symlink. Later, the stopped-container file API opens\n`d.RootfsPath()` and passes that file descriptor to `forkfile`, which chroots to\nit.\n\n```\nmetadata.yaml\nrootfs/\nrootfs -> /\n```\n\nIn practice, this allows a malicious actor to access the host's filesystem\nwith root privileges.\n\n\n### PoC\n\nBelow, we map the container's rootfs to `/` on the host, but it can be\nmapped anywhere. We then retrieve the host's `/etc/shadow` file and\ncreate a file in `/`.\n\n```\n#!/bin/sh\nset -eu\n\ntmpdir=$(mktemp -d)\ncleanup() {\n    rm -rf \"${tmpdir}\"\n}\ntrap cleanup EXIT INT QUIT TERM HUP\n\nmkdir -p \"${tmpdir",
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [
+    "GHSA-vghh-5rfx-xhq8"
+   ],
+   "key": "GHSA-vghh-5rfx-xhq8",
+   "kind": "advisory",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "advisory",
+     "org": "github-advisory",
+     "org_name": "GitHub Advisory Database",
+     "published": "2026-11-06T19:36:07Z",
+     "syndicated_of": null,
+     "title": "LXD has arbitrary file read+write on host via rootfs/ symlink in malicious image",
+     "type": "advisory",
+     "url": "https://github.com/advisories/GHSA-vghh-5rfx-xhq8"
+    }
+   ],
+   "severity": "CRITICAL",
+   "source_count": 1,
+   "sources": [
+    "github-advisory"
+   ],
+   "status": "unverified",
+   "title": "LXD has arbitrary file read+write on host via rootfs/ symlink in malicious image",
+   "zero_day_reported": false
+  },
+  "NEWS-16e836d5648d2f9c": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-16e836d5648d2f9c",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "darkreading.com",
+     "org_name": "Dark Reading",
+     "published": "2026-11-20T21:03:27Z",
+     "syndicated_of": null,
+     "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+     "type": "mention",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "darkreading.com"
+   ],
+   "status": "unverified",
+   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+   "zero_day_reported": true
+  },
+  "NEWS-228e87ea0e7cebae": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-228e87ea0e7cebae",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-26T01:46:32Z",
+     "syndicated_of": null,
+     "title": "FastUnlock: Windows Narrator LockScreen Bypass 0day Vulnerability",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50650355"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-19T14:25:40Z",
+     "syndicated_of": null,
+     "title": "FastUnlock: Windows Narrator LockScreen Bypass 0day Vulnerability",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50560543"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "FastUnlock: Windows Narrator LockScreen Bypass 0day Vulnerability",
+   "zero_day_reported": true
+  },
+  "NEWS-26578b416e3818c9": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-26578b416e3818c9",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-19T14:25:48Z",
+     "syndicated_of": null,
+     "title": "Suspected Chinese APT exploited VMware vCenter zero-day to bypass auth",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50560544"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Suspected Chinese APT exploited VMware vCenter zero-day to bypass auth",
+   "zero_day_reported": true
+  },
+  "NEWS-3912dc575ecc0691": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-3912dc575ecc0691",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-11T17:47:21Z",
+     "syndicated_of": null,
+     "title": "Chrome zero-day whack-a-mole continues as 2026 tally hits 8",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50456204"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Chrome zero-day whack-a-mole continues as 2026 tally hits 8",
+   "zero_day_reported": true
+  },
+  "NEWS-3cdb47a8a7541b89": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-3cdb47a8a7541b89",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "research",
+     "org": "zerodayinitiative",
+     "org_name": "Trend Micro Zero Day Initiative",
+     "published": "2026-11-24T06:00:00Z",
+     "syndicated_of": null,
+     "title": "ZDI-26-1046: (0Day) Texas Instruments Smart Amplifier Driver for Speakers Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+     "type": "mention",
+     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1046/"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "zerodayinitiative"
+   ],
+   "status": "unverified",
+   "title": "ZDI-26-1046: (0Day) Texas Instruments Smart Amplifier Driver for Speakers Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+   "zero_day_reported": true
+  },
+  "NEWS-41c5f0cc8fbecda7": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-41c5f0cc8fbecda7",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "darkreading.com",
+     "org_name": "Dark Reading",
+     "published": "2026-11-23T16:17:21Z",
+     "syndicated_of": null,
+     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+     "type": "mention",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "darkreading.com"
+   ],
+   "status": "unverified",
+   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+   "zero_day_reported": true
+  },
+  "NEWS-4738b0a51b8ea492": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-4738b0a51b8ea492",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-20T17:42:55Z",
+     "syndicated_of": null,
+     "title": "Chinese attackers used AI agents to find and exploit a university zero-day",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50578778"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Chinese attackers used AI agents to find and exploit a university zero-day",
+   "zero_day_reported": true
+  },
+  "NEWS-6b251c07d63e62c1": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-6b251c07d63e62c1",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-16T11:12:07Z",
+     "syndicated_of": null,
+     "title": "New Windows SignDrop zero-day gives hackers SYSTEM privileges",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50516289"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "New Windows SignDrop zero-day gives hackers SYSTEM privileges",
+   "zero_day_reported": true
+  },
+  "NEWS-6d888fca426d751f": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": true,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-6d888fca426d751f",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "bleepingcomputer.com",
+     "org_name": "BleepingComputer",
+     "published": "2026-11-27T17:06:13Z",
+     "syndicated_of": null,
+     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+     "type": "mention",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "bleepingcomputer.com"
+   ],
+   "status": "unverified",
+   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+   "zero_day_reported": true
+  },
+  "NEWS-834cf874c6b577bd": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-834cf874c6b577bd",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-14T18:50:31Z",
+     "syndicated_of": null,
+     "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50499658"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-13T16:51:24Z",
+     "syndicated_of": null,
+     "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50486192"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+   "zero_day_reported": true
+  },
+  "NEWS-84f7ebfccf4bb7d3": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-84f7ebfccf4bb7d3",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "thehackernews.com",
+     "org_name": "The Hacker News",
+     "published": "2026-11-23T15:10:48Z",
+     "syndicated_of": null,
+     "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+     "type": "mention",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "thehackernews.com"
+   ],
+   "status": "unverified",
+   "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+   "zero_day_reported": true
+  },
+  "NEWS-90f1f3735ef55ea7": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-90f1f3735ef55ea7",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-21T18:56:35Z",
+     "syndicated_of": null,
+     "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50592379"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day",
+   "zero_day_reported": true
+  },
+  "NEWS-9b9316e8964eeb95": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-9b9316e8964eeb95",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "thehackernews.com",
+     "org_name": "The Hacker News",
+     "published": "2026-11-27T05:48:20Z",
+     "syndicated_of": null,
+     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+     "type": "mention",
+     "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "thehackernews.com"
+   ],
+   "status": "unverified",
+   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+   "zero_day_reported": true
+  },
+  "NEWS-b95b111be4d9ef6f": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-b95b111be4d9ef6f",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-21T13:29:07Z",
+     "syndicated_of": null,
+     "title": "Chinese-nexus actor's Cairn AI agents found a zero-day on their own",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50589025"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Chinese-nexus actor's Cairn AI agents found a zero-day on their own",
+   "zero_day_reported": true
+  },
+  "NEWS-c63db95dbfc85df4": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-c63db95dbfc85df4",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "news",
+     "org": "thehackernews.com",
+     "org_name": "The Hacker News",
+     "published": "2026-11-21T11:03:17Z",
+     "syndicated_of": null,
+     "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+     "type": "mention",
+     "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "thehackernews.com"
+   ],
+   "status": "unverified",
+   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+   "zero_day_reported": true
+  },
+  "NEWS-d4502e63aa650349": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-d4502e63aa650349",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-03T07:51:54Z",
+     "syndicated_of": null,
+     "title": "Google patched a zero day I found and has not paid me",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50349249"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Google patched a zero day I found and has not paid me",
+   "zero_day_reported": true
+  },
+  "NEWS-e4be1456a238f6ba": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-e4be1456a238f6ba",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-24T08:54:51Z",
+     "syndicated_of": null,
+     "title": "The PlayStation 0day that could take over any PSN account",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50625571"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "The PlayStation 0day that could take over any PSN account",
+   "zero_day_reported": true
+  },
+  "NEWS-eeffbf570da03e55": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-eeffbf570da03e55",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-27T11:47:30Z",
+     "syndicated_of": null,
+     "title": "AI Finds 28 Zero-Day Flaws in Physical Robotics Software",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50665776"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "AI Finds 28 Zero-Day Flaws in Physical Robotics Software",
+   "zero_day_reported": true
+  },
+  "NEWS-f64f8848f36f4217": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-f64f8848f36f4217",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-26T04:46:50Z",
+     "syndicated_of": null,
+     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50651535"
+    },
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-25T14:50:17Z",
+     "syndicated_of": null,
+     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50642880"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+   "zero_day_reported": true
+  },
+  "NEWS-fc3b62ee6bcc1927": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": true,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-fc3b62ee6bcc1927",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-03T07:21:44Z",
+     "syndicated_of": null,
+     "title": "Ask HN: How are you protecting your apps and infra after recent vulnerabilities?",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50349058"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Ask HN: How are you protecting your apps and infra after recent vulnerabilities?",
+   "zero_day_reported": true
+  },
+  "NEWS-fe19e65ad9194316": {
+   "affected": [],
+   "attention": false,
+   "cvss": null,
+   "exploited_reported": false,
+   "first_seen": "2026-11-30T10:25:13Z",
+   "identifiers": [],
+   "key": "NEWS-fe19e65ad9194316",
+   "kind": "news",
+   "last_updated": "2026-11-30T10:25:13Z",
+   "mentions": [
+    {
+     "first_seen": "2026-11-30T10:25:13Z",
+     "kind": "community",
+     "org": "hacker-news",
+     "org_name": "Hacker News (Y Combinator)",
+     "published": "2026-11-20T04:49:22Z",
+     "syndicated_of": null,
+     "title": "Windows Narrator LockScreen Bypass 0day",
+     "type": "mention",
+     "url": "https://news.ycombinator.com/item?id=50570304"
+    }
+   ],
+   "severity": null,
+   "source_count": 1,
+   "sources": [
+    "hacker-news"
+   ],
+   "status": "unverified",
+   "title": "Windows Narrator LockScreen Bypass 0day",
+   "zero_day_reported": true
+  }
+ },
+ "schema_version": 1
+}
