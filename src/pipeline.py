@@ -16,7 +16,8 @@ from src.notifications.compose import brief
 from src.processing.correlate import Correlator
 from src.processing.store import Database
 from src.processing.validate import validate_all
-from src.reporting.builders import ReportExistsError, build_daily, build_dashboard, build_monthly, monthly_paths
+from src.reporting.builders import (ReportExistsError, build_daily, build_dashboard, build_day_pages, build_monthly,
+                                    monthly_paths)
 
 log = logging.getLogger("cvi.pipeline")
 
@@ -182,6 +183,7 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
         y, m = month or previous_month(now.date())
         summary["monthly"] = _finalize(settings, db, y, m, force_monthly)
     summary["dashboard"] = build_dashboard(settings, db)
+    summary["day_pages"] = len(build_day_pages(settings, db))
 
     stage("save-database")
     if mode in ("daily", "backfill"):

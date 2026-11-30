@@ -162,6 +162,7 @@ def build_daily(settings, db, corr, local_day: date, window: tuple[datetime, dat
         "## Highlights\n",
         highlight_list(notable(new + upd_records, 20)),
         f"## New CVEs ({len(new)})\n",
+        "Full per-day tables (displayed on GitHub): [reports/daily-cves](../../../daily-cves/README.md)\n\n",
         markdown_table(new[:limit], desc),
         (f"\n_{len(new) - limit} more rows are in the CSV file._\n" if len(new) > limit else ""),
         f"## Important updates to existing CVEs ({len(important)})\n",
@@ -205,6 +206,12 @@ def build_monthly(settings, db, year: int, month: int, final: bool, force: bool 
         meta = json.loads(paths["meta"].read_text(encoding="utf-8"))
         if meta.get("status") == "final" and not force:
             raise ReportExistsError(f"Final report for {year}-{month:02d} already exists; use --force to regenerate")
+        # Keep a copy only when a version is being superseded for good: an interim report
+        # being finalised, or a final report regenerated with --force. Daily interim refreshes
+        # are not archived (they would add a multi-MB copy every day).
+        if not final and meta.get("status") != "final":
+            meta = None
+    if paths["meta"].exists() and meta is not None:
         hist = paths["dir"] / "history"
         stamp = (meta.get("generated_at") or iso(utcnow())).replace(":", "").replace("-", "")
         for key in ("md", "csv", "meta"):
@@ -230,8 +237,9 @@ def build_monthly(settings, db, year: int, month: int, final: bool, force: bool 
         "## Most important vulnerabilities\n", highlight_list(notable(recs, 25)),
         "## Active exploitation & CISA KEV\n", kev_section(recs),
         "## ATTENTION – Multiple Sources\n", attention_section(recs),
-        f"## All CVEs ({len(recs)}) — sorted by severity, then publication date\n",
-        markdown_table(recs, int(settings.get("reports.description_max_chars", 220))),
+        f"## All CVEs ({len(recs)}) — one table per publication day\n",
+        "Click a date to open that day's full table on GitHub. The complete month is also in the CSV file next to this report.\n\n",
+        day_links_table(settings, recs, "../../daily-cves/"),
         "\n## Unverified disclosures\n",
         "Items below were reported by monitored sources but are not (yet) confirmed by NVD. They are never counted in the tables above.\n\n",
         unverified_table(unv), "\n---\n", LEGEND,
@@ -277,13 +285,6 @@ def build_dashboard(settings, db) -> str:
     unv = [u for u in db.unverified.values() if u.get("status") != "expired"]
     from src.collectors.cwe import load_cwe_names
     _write(settings.reports_dir / "dashboard.csv", to_csv(recs, load_cwe_names(settings)))
-    max_rows = int(settings.get("reports.dashboard_max_rows", 1500))
-    table_recs, note = recs, ""
-    if len(recs) > max_rows:
-        table_recs = [r for r in recs if severity_of(r) in ("CRITICAL", "HIGH") or r.get("kev") or r.get("attention")
-                      or (r.get("exploitation") or {}).get("status")]
-        note = (f"\n_Showing {len(table_recs)} Critical/High/KEV/exploited/attention CVEs of {len(recs)}. "
-                f"The complete table is in [dashboard.csv](dashboard.csv)._\n")
     md = [
         "# CVE Intelligence Dashboard\n",
         f"Updated {iso(utcnow())} · CVEs published in the last {days} days · Database total: {sum(1 for _ in db.active())} CVEs\n",
@@ -292,10 +293,127 @@ def build_dashboard(settings, db) -> str:
         "## Active exploitation & CISA KEV\n", kev_section(recs),
         "## ATTENTION – Multiple Sources\n", attention_section(recs),
         "## Older CVEs with new KEV / multi-source activity\n", markdown_table(sort_records(hot)) if hot else "_None._\n",
-        f"## CVE table (last {days} days)\n", note, markdown_table(table_recs, int(settings.get("reports.description_max_chars", 220))),
+        f"## CVE tables by day (last {days} days)\n",
+        "Each date opens the full table of CVEs published that day, displayed directly on GitHub. "
+        "All days: [daily-cves/README.md](daily-cves/README.md) · Everything in one file: [dashboard.csv](dashboard.csv) (download).\n\n",
+        day_links_table(settings, recs, "daily-cves/"),
         "\n## Unverified disclosures\n", unverified_table(unv), "\n---\n", LEGEND,
         "\nMonthly archives: [reports/monthly](monthly/README.md)\n",
     ]
     path = settings.reports_dir / "dashboard.md"
     _write(path, "".join(md))
     return str(path.relative_to(settings.root))
+
+
+# ------------------------------------------------------ daily CVE pages
+# GitHub renders Markdown/CSV files as pages/tables only when they are small
+# (roughly 512 KB); bigger files must be downloaded. Every page below is kept
+# under PAGE_LIMIT bytes, splitting a busy day into several parts if needed.
+PAGE_LIMIT = 400_000
+
+
+def day_page_dir(settings) -> Path:
+    return settings.reports_dir / "daily-cves"
+
+
+def _day_rel(day: str, part: int = 1) -> str:
+    return f"{day[:4]}/{day[5:7]}/{day}" + (f"-part{part}" if part > 1 else "") + ".md"
+
+
+def _records_by_day(db) -> dict[str, list[dict]]:
+    days: dict[str, list[dict]] = {}
+    for r in db.active():
+        if r.get("published"):
+            days.setdefault(r["published"][:10], []).append(r)
+    return days
+
+
+def build_day_pages(settings, db, days: set[str] | None = None) -> list[str]:
+    """One table page per NVD publication day (UTC): reports/daily-cves/YYYY/MM/YYYY-MM-DD.md."""
+    by_day = _records_by_day(db)
+    targets = sorted(by_day) if days is None else sorted(d for d in days if d in by_day)
+    desc = int(settings.get("reports.description_max_chars", 220))
+    written = []
+    for day in targets:
+        recs = sort_records(by_day[day])
+        assert_unique(recs)
+        c = severity_counts(recs)
+        updated = max((r.get("last_updated") or "") for r in recs)
+        header_lines = [
+            f"# CVEs published on {day} (UTC)\n",
+            f"[← All days](../../README.md) · Last updated {updated} · {len(recs)} unique CVEs · "
+            f"Critical {c['CRITICAL']} · High {c['HIGH']} · Medium {c['MEDIUM']} · Low {c['LOW']}"
+            + (f" · Not scored {c[NA]}" if c.get(NA) else "")
+            + f" · CISA KEV {sum(1 for r in recs if r.get('kev'))} · Attention {sum(1 for r in recs if r.get('attention'))}\n",
+            "Sorted by severity, then publication time. CVE IDs link to NVD; exploit, advisory and news links are under *Exploit Status*.\n",
+        ]
+        # split rows into parts that stay under the render limit
+        parts: list[list[dict]] = [[]]
+        size = 0
+        for r in recs:
+            row_len = len(markdown_table([r], desc).split("\n", 2)[2].encode("utf-8"))
+            if parts[-1] and size + row_len > PAGE_LIMIT - 8000:
+                parts.append([])
+                size = 0
+            parts[-1].append(r)
+            size += row_len
+        base = day_page_dir(settings)
+        for i, chunk in enumerate(parts, 1):
+            nav = ""
+            if len(parts) > 1:
+                links = " · ".join(f"**Part {j}**" if j == i else f"[Part {j}]({Path(_day_rel(day, j)).name})" for j in range(1, len(parts) + 1))
+                nav = f"\n{links} (this day is split into {len(parts)} pages so GitHub can display each one)\n"
+            first = sort_records(chunk)[0]
+            last = sort_records(chunk)[-1]
+            rng = f"\nRows {sum(len(p) for p in parts[:i-1]) + 1}–{sum(len(p) for p in parts[:i])} of {len(recs)} ({severity_of(first) or NA} → {severity_of(last) or NA})\n" if len(parts) > 1 else ""
+            text = "".join(header_lines) + nav + rng + "\n" + markdown_table(chunk, desc) + "\n---\n" + LEGEND
+            path = base / _day_rel(day, i)
+            _write(path, text)
+            written.append(str(path.relative_to(settings.root)))
+        # remove stale extra parts if the day now needs fewer pages
+        n = len(parts) + 1
+        while (base / _day_rel(day, n)).exists():
+            (base / _day_rel(day, n)).unlink()
+            n += 1
+    build_day_index(settings, db, by_day)
+    return written
+
+
+def build_day_index(settings, db, by_day: dict[str, list[dict]] | None = None) -> str:
+    by_day = by_day or _records_by_day(db)
+    rows = []
+    for day in sorted(by_day, reverse=True):
+        recs = by_day[day]
+        c = severity_counts(recs)
+        parts = 1
+        while (day_page_dir(settings) / _day_rel(day, parts + 1)).exists():
+            parts += 1
+        link = f"[{day}]({_day_rel(day)})" + ("".join(f" [p{j}]({_day_rel(day, j)})" for j in range(2, parts + 1)) if parts > 1 else "")
+        rows.append(f"| {link} | {len(recs)} | {c['CRITICAL']} | {c['HIGH']} | {c['MEDIUM']} | {c['LOW']} | {c.get(NA, 0)} | "
+                    f"{sum(1 for r in recs if r.get('kev'))} | {sum(1 for r in recs if r.get('attention'))} |")
+    text = ("# Daily CVE tables\n\n"
+            "Every CVE in the database, one page per **NVD publication day (UTC)**, newest first. Click a date to see its table "
+            "directly on GitHub (no download needed). Each CVE appears exactly once, on the day it was published; later updates "
+            "(CVSS, KEV, exploits, EPSS, sources) are applied to that same row.\n\n"
+            "| Day | CVEs | Critical | High | Medium | Low | Not scored | CISA KEV | Attention |\n"
+            "|---|---|---|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
+    path = day_page_dir(settings) / "README.md"
+    _write(path, text)
+    return str(path.relative_to(settings.root))
+
+
+def day_links_table(settings, recs: list[dict], prefix: str) -> str:
+    """Compact per-day summary rows linking to reports/daily-cves pages."""
+    by_day: dict[str, list[dict]] = {}
+    for r in recs:
+        if r.get("published"):
+            by_day.setdefault(r["published"][:10], []).append(r)
+    if not by_day:
+        return "_None._\n"
+    lines = ["| Day | CVEs | Critical | High | Medium | Low | Not scored | CISA KEV | Attention |", "|---|---|---|---|---|---|---|---|---|"]
+    for day in sorted(by_day, reverse=True):
+        rs = by_day[day]
+        c = severity_counts(rs)
+        lines.append(f"| [{day}]({prefix}{_day_rel(day)}) | {len(rs)} | {c['CRITICAL']} | {c['HIGH']} | {c['MEDIUM']} | {c['LOW']} | "
+                     f"{c.get(NA, 0)} | {sum(1 for r in rs if r.get('kev'))} | {sum(1 for r in rs if r.get('attention'))} |")
+    return "\n".join(lines) + "\n"

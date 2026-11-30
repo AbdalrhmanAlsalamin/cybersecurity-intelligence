@@ -4,7 +4,8 @@ Automated, de-duplicated CVE intelligence built with Python and GitHub Actions.
 
 Every day at **09:00 Asia/Amman** the workflow collects new and updated vulnerabilities from authoritative sources, merges everything it learns about each CVE into **one record**, flags CVEs that several independent sources are talking about, updates the database and reports in this repository, commits them, and then emails a summary. Monthly archives (Markdown and CSV) are kept for every calendar month.
 
-- **Dashboard:** [`reports/dashboard.md`](reports/dashboard.md) (complete table: [`reports/dashboard.csv`](reports/dashboard.csv))
+- **Daily CVE tables (view on GitHub, no download):** [`reports/daily-cves/`](reports/daily-cves/README.md), with one table per NVD publication day
+- **Dashboard:** [`reports/dashboard.md`](reports/dashboard.md) (complete table as a download: [`reports/dashboard.csv`](reports/dashboard.csv))
 - **Monthly archives:** [`reports/monthly/README.md`](reports/monthly/README.md), for example `reports/2026/11-November/`
 - **Master database:** [`data/master-cves.json`](data/master-cves.json)
 
@@ -98,7 +99,9 @@ cybersecurity-intelligence/
 │   └── reference/cwe-names.json
 ├── reports/
 │   ├── dashboard.md / dashboard.csv
-│   ├── daily/YYYY/MM/YYYY-MM-DD.md (+ -new-cves.csv)
+│   ├── daily-cves/README.md   # index of days → one table page per publication day (displayed on GitHub)
+│   ├── daily-cves/YYYY/MM/YYYY-MM-DD.md (busy days split into -part2, -part3… to stay displayable)
+│   ├── daily/YYYY/MM/YYYY-MM-DD.md (+ -new-cves.csv)   # what changed in each run
 │   ├── monthly/README.md      # index of all monthly archives
 │   └── YYYY/MM-Month/
 │       ├── CVE-Report-YYYY-MM.md
@@ -189,6 +192,8 @@ python -m src.main run --mode daily --sources nvd,cisa_kev   # run a subset of s
 ```
 
 ## Reports and emails
+
+**Viewing on GitHub.** GitHub only displays Markdown and CSV files as formatted pages or tables when they are small (roughly 512 KB). A month of CVEs is about 15 MB, so the full tables are published as **one page per publication day** under [`reports/daily-cves/`](reports/daily-cves/README.md). Each page stays under 400 KB, and busy days are split into parts. The dashboard and monthly reports link to these pages. The monthly CSV files remain the complete downloadable archive.
 
 Every CVE table has these columns, sorted by severity and then by newest publication date:
 

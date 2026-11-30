@@ -252,3 +252,19 @@ def test_alias_to_untracked_cve_is_pruned(settings):
     db = load(settings)
     assert "GHSA-cfgh-jmpq-rvwx" not in db.aliases
     assert "CVE-2026-77777" in db.unverified  # NVD does not know it yet -> unverified, not lost
+
+
+def test_day_pages_render_every_cve_once(settings):
+    import re
+    from datetime import date
+
+    from src.reporting.builders import PAGE_LIMIT
+    from tests.fakes import FakeHttp
+    run(settings, "backfill", date(2026, 11, 1), date(2026, 11, 30), http=FakeHttp(routes(base_pub(), lookups=LOOKUPS)))
+    pages = sorted((settings.reports_dir / "daily-cves").rglob("20*.md"))
+    ids = [m for p in pages for m in re.findall(r"^\| \[(CVE-[\d-]+)\]", p.read_text(), re.M)]
+    assert sorted(ids) == sorted([C1, C2, C4, LOG4J]) and len(ids) == len(set(ids))
+    assert all(p.stat().st_size < PAGE_LIMIT for p in pages)
+    index = (settings.reports_dir / "daily-cves" / "README.md").read_text()
+    assert "[2026-11-09](2026/11/2026-11-09.md)" in index
+    assert "daily-cves/2026/11/2026-11-09.md" in (settings.reports_dir / "dashboard.md").read_text()
