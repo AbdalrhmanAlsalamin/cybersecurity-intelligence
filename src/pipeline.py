@@ -103,6 +103,10 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
             if c is nvd and res.errors:
                 nvd_ok = False
             log.info("Source %-18s %s", c.key, res.stats or "")
+            for e in res.errors:
+                log.warning("Source %s issue: %s", c.key, e)
+        if mode == "backfill" and nvd is not None and not nvd_ok:
+            raise RuntimeError("NVD (primary source) failed during backfill; aborting so no incomplete archive is committed")
 
         stage("correlate")
         for key, res in results.items():
@@ -113,6 +117,7 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
         lookup = (lambda ids: nvd.lookup(ctx, ids)) if nvd else None
         corr.resolve_pending(lookup, int(settings.get("correlation.max_nvd_lookups_per_run", 150)))
         corr.expire_unverified()
+        corr.prune_aliases()
 
         stage("enrich")
         cutoff = now - timedelta(days=int(settings.get("enrichment.epss_refresh_days", 120)))
@@ -128,6 +133,7 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
             summary["source_stats"][c.key] = dict(res.stats, errors=len(res.errors))
             summary["errors"] += res.errors
             corr.apply_evidence(res.evidence)
+        corr.prune_aliases()
         summary["correlation"] = corr.stats
 
     stage("report")

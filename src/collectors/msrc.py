@@ -37,11 +37,17 @@ class MSRCCollector(BaseCollector):
             res.errors.append(f"MSRC updates: {exc}")
             return res
         lo = ctx.window_start - timedelta(days=2)
+        # Old monthly documents keep getting minor revisions, so only documents first
+        # released in (or shortly before) the window are read; revisions to recent
+        # documents (<= 62 days old) are still picked up.
+        recent = ctx.window_start - timedelta(days=62)
         docs = []
         for u in updates:
             cur = parse_dt(u.get("CurrentReleaseDate"))
             init = parse_dt(u.get("InitialReleaseDate"))
-            if (cur and cur >= lo) or (init and lo <= init <= ctx.window_end):
+            if init and init < recent:
+                continue
+            if (init and lo <= init <= ctx.window_end) or (cur and cur >= lo):
                 docs.append(u)
         for u in docs:
             url = u.get("CvrfUrl") or f"{base}/cvrf/{u.get('ID')}"

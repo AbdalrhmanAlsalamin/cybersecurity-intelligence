@@ -456,6 +456,12 @@ class Correlator:
             if alias in self.db.unverified:
                 self._merge_unverified_into(rec, alias)
 
+    def prune_aliases(self) -> None:
+        """Keep only aliases whose CVE is in the database (others are re-learnt when it is added)."""
+        for alias, target in list(self.db.aliases.items()):
+            if target not in self.db.records:
+                del self.db.aliases[alias]
+
     def expire_unverified(self, days: int = 30) -> None:
         cutoff = self.now - timedelta(days=days)
         for item in self.db.unverified.values():

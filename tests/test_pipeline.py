@@ -221,3 +221,34 @@ def test_final_monthly_report_protected(settings):
     build_monthly(settings, db, 2026, 11, final=True, force=True)
     hist = list((settings.reports_dir / "2026" / "11-November" / "history").glob("*"))
     assert any(".interim-" in p.name for p in hist) and any(".final-" in p.name for p in hist)
+
+
+def test_backfill_aborts_when_nvd_fails(settings):
+    from datetime import date
+
+    from src.common.http import HttpError
+    from tests.fakes import FakeHttp
+    r = routes(base_pub(), lookups=LOOKUPS)
+    r[NVD] = HttpError("HTTP 503", 503)
+    with pytest.raises(RuntimeError, match="NVD"):
+        run(settings, "backfill", date(2026, 11, 1), date(2026, 11, 30), http=FakeHttp(r))
+    assert not (settings.reports_dir / "2026" / "11-November").exists()
+
+
+def test_alias_to_untracked_cve_is_pruned(settings):
+    from datetime import date
+
+    from tests.fakes import FakeHttp
+    r = routes(base_pub(), lookups=LOOKUPS)
+    adv = r["https://api.github.com/advisories"]
+    def with_extra(u, p):
+        resp = adv(u, p)
+        data = resp.json() + [{"ghsa_id": "GHSA-cfgh-jmpq-rvwx", "cve_id": "CVE-2026-77777", "html_url": "https://github.com/advisories/GHSA-cfgh-jmpq-rvwx",
+                               "summary": "x", "description": "x", "severity": "low", "published_at": "2026-11-07T00:00:00Z",
+                               "updated_at": "2026-11-07T00:00:00Z", "withdrawn_at": None, "cvss": {}, "cwes": [], "references": [], "vulnerabilities": []}]
+        return FakeResponse(data)
+    r["https://api.github.com/advisories"] = with_extra
+    run(settings, "backfill", date(2026, 11, 1), date(2026, 11, 30), http=FakeHttp(r))
+    db = load(settings)
+    assert "GHSA-cfgh-jmpq-rvwx" not in db.aliases
+    assert "CVE-2026-77777" in db.unverified  # NVD does not know it yet -> unverified, not lost

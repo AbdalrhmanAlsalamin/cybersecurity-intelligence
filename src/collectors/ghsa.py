@@ -83,6 +83,7 @@ class GitHubAdvisoryCollector(BaseCollector):
                         "affected": affected,
                         "references": adv.get("references") or [],
                         "updated": adv.get("updated_at"),
+                        "in_window": True,  # queried by publication/update date for this window
                     },
                 )
             )

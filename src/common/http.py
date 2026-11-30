@@ -66,7 +66,8 @@ class HttpClient:
             self._throttle(host)
             try:
                 resp = self.session.request(method, url, **kwargs)
-            except (requests.ConnectionError, requests.Timeout) as exc:
+            except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError,
+                    requests.exceptions.ContentDecodingError) as exc:
                 last_exc = exc
                 delay = self._delay(attempt, None)
                 log.warning("Network error on %s (attempt %d/%d): %s; retrying in %.0fs",
