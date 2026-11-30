@@ -112,9 +112,8 @@ def test_backfill_end_to_end(settings):
     db = load(settings)
 
     # exactly one record per CVE; rejected CVE never stored; old KEV CVE adopted
-    assert set(db.records) == {C1, C2, C4, LOG4J}
-    assert db.records[LOG4J]["adopted"].startswith("added to CISA KEV")
-    assert "CVE-2019-0001" not in db.records  # KEV entry outside window: not adopted
+    assert set(db.records) == {C1, C2, C4}
+    assert LOG4J not in db.records and "CVE-2019-0001" not in db.records   # nothing published before 2026-11-01
 
     r1 = db.records[C1]
     orgs = {s["org"] for s in r1["sources"]}
@@ -142,7 +141,7 @@ def test_backfill_end_to_end(settings):
 
     # reports
     month_dir = settings.reports_dir / "2026" / "11-November"
-    md, csv_path = month_dir / "CVE-Report-2026-11.md", month_dir / "CVE-Report-2026-11.csv"
+    md, csv_path = month_dir / "README.md", month_dir / "CVE-Report-2026-11.csv"
     assert md.exists() and csv_path.exists()
     rows = list(csv.DictReader(csv_path.open(encoding="utf-8")))
     ids = [r["CVE ID"] for r in rows]
@@ -154,7 +153,8 @@ def test_backfill_end_to_end(settings):
     assert by[C1]["Attention"].startswith("ATTENTION – Multiple Sources (6)")
     text = md.read_text(encoding="utf-8")
     assert f"[{C1}](https://nvd.nist.gov/vuln/detail/{C1})" in text and "Unverified disclosures" in text
-    assert (settings.reports_dir / "dashboard.md").exists()
+    assert (settings.reports_dir / "README.md").exists()
+    assert not list(settings.reports_dir.rglob("*.meta.json")) and not (settings.reports_dir / "dashboard.md").exists()
     assert validate_all(settings.root, settings.data_dir, settings.reports_dir) == []
     assert summary["validation"] == "passed"
 
@@ -219,8 +219,9 @@ def test_final_monthly_report_protected(settings):
     with pytest.raises(ReportExistsError):
         build_monthly(settings, db, 2026, 11, final=True)
     build_monthly(settings, db, 2026, 11, final=True, force=True)
+    db.save()
     hist = list((settings.reports_dir / "2026" / "11-November" / "history").glob("*"))
-    assert any(".interim-" in p.name for p in hist) and any(".final-" in p.name for p in hist)
+    assert any(".final-" in p.name for p in hist)
 
 
 def test_backfill_aborts_when_nvd_fails(settings):
@@ -261,10 +262,13 @@ def test_day_pages_render_every_cve_once(settings):
     from src.reporting.builders import PAGE_LIMIT
     from tests.fakes import FakeHttp
     run(settings, "backfill", date(2026, 11, 1), date(2026, 11, 30), http=FakeHttp(routes(base_pub(), lookups=LOOKUPS)))
-    pages = sorted((settings.reports_dir / "daily-cves").rglob("20*.md"))
+    pages = sorted((settings.reports_dir / "2026" / "11-November").glob("2026-11-*.md"))
     ids = [m for p in pages for m in re.findall(r"^\| \[(CVE-[\d-]+)\]", p.read_text(), re.M)]
-    assert sorted(ids) == sorted([C1, C2, C4, LOG4J]) and len(ids) == len(set(ids))
+    assert sorted(ids) == sorted([C1, C2, C4]) and len(ids) == len(set(ids))
     assert all(p.stat().st_size < PAGE_LIMIT for p in pages)
-    index = (settings.reports_dir / "daily-cves" / "README.md").read_text()
-    assert "[2026-11-09](2026/11/2026-11-09.md)" in index
-    assert "daily-cves/2026/11/2026-11-09.md" in (settings.reports_dir / "dashboard.md").read_text()
+    index = (settings.reports_dir / "README.md").read_text()
+    assert "[2026-11-09](2026/11-November/2026-11-09.md)" in index and "<details open>" in index
+    day = (settings.reports_dir / "2026" / "11-November" / "2026-11-09.md").read_text()
+    assert "<summary><b>🔴 Critical (1)</b></summary>" in day
+    month = (settings.reports_dir / "2026" / "11-November" / "README.md").read_text()
+    assert "[2026-11-20](2026-11-20.md)" in month

@@ -11,6 +11,26 @@
     ]
   },
   "last_window_end": "2026-11-30T10:25:13Z",
+  "monthly_reports": {
+    "2026-11": {
+      "attention": 145,
+      "generated_at": "2026-11-30T12:20:28Z",
+      "kev": 28,
+      "month": 11,
+      "severity_counts": {
+        "CRITICAL": 1302,
+        "HIGH": 6303,
+        "LOW": 1017,
+        "MEDIUM": 6445,
+        "NONE": 3,
+        "Not available": 674
+      },
+      "status": "interim",
+      "total": 15744,
+      "unverified": 40,
+      "year": 2026
+    }
+  },
   "pending_lookups": [
     "CVE-2026-102830",
     "CVE-2026-102831",

@@ -128,6 +128,15 @@ class Database:
             return identifier
         return self.aliases.get(identifier)
 
+    def purge_before(self, day: str) -> int:
+        """Drop CVEs published before `day` (YYYY-MM-DD) and aliases pointing to them."""
+        old = [cid for cid, r in self.records.items() if (r.get("published") or "9999")[:10] < day]
+        for cid in old:
+            del self.records[cid]
+        gone = set(old)
+        self.aliases = {a: t for a, t in self.aliases.items() if t not in gone}
+        return len(old)
+
     def active(self) -> Iterable[dict]:
         return (r for r in self.records.values() if not r.get("rejected"))
 

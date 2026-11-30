@@ -86,13 +86,19 @@ class Correlator:
         return self.mirrors.get(ev.org, ev.org)
 
     # ----------------------------------------------------- official data
-    def apply_official(self, records: list[dict[str, Any]], origin: str = "nvd") -> None:
+    def apply_official(self, records: list[dict[str, Any]], origin: str = "nvd", allow_old: bool = False) -> None:
         for off in records:
             cid = off["id"]
             rec = self.db.get(cid)
             if rec is None:
                 if off.get("rejected"):
                     self.stats["rejected_skipped"] += 1
+                    continue
+                published = parse_dt(off.get("published"))
+                if not allow_old and self.tracking_start and (published is None or published < self.tracking_start):
+                    # e.g. an old CVE that NVD modified today: outside the tracked period
+                    self.stats.setdefault("old_skipped", 0)
+                    self.stats["old_skipped"] += 1
                     continue
                 rec = _empty_record(cid, self.now_iso)
                 self.db.add(rec)
@@ -221,11 +227,13 @@ class Correlator:
                 continue
             if off.get("rejected"):
                 continue
-            self.apply_official([off])
+            self.apply_official([off], allow_old=bool(reason))
             rec = self.db.get(cid)
             if rec and not in_scope:
                 rec["adopted"] = reason
                 self.stats["adopted"] += 1
+            if rec is None:
+                continue
             for ev in evs:
                 self.attach(rec, ev)
         for cid in missing:

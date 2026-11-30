@@ -25,10 +25,10 @@ correlation:
   title_similarity_threshold: 0.82  # Jaccard similarity above which two articles are treated as the same story (syndication)
   max_nvd_lookups_per_run: 150           # unknown CVE ids (from news/exploit feeds) resolved against NVD per run, no API key
   max_nvd_lookups_per_run_with_key: 1000 # same, when NVD_API_KEY is set (10x higher rate limit)
-  adopt_on:                     # evidence that pulls an OLDER (pre-tracking_start) CVE into the database
-    - kev
-    - vendor_exploited
-    - exploit
+  # Evidence that may pull an OLDER (pre-tracking_start) CVE into the database.
+  # Empty = only CVEs published on/after tracking_start are ever stored or displayed.
+  # Possible values: kev, vendor_exploited, exploit
+  adopt_on: []
   # Domains that republish other outlets' content. Articles from the key are
   # attributed to the value organisation (so mirrors never inflate source counts).
   mirror_domains:
@@ -46,9 +46,7 @@ enrichment:
   article_fetch_limit: 60       # max news articles fetched in full per run (to find CVE IDs not in RSS summaries)
 
 reports:
-  dashboard_days: 30            # dashboard shows CVEs published in the last N days + all KEV/attention CVEs
   description_max_chars: 220
-  daily_table_limit: 300        # cap rows in the daily email/report "new CVEs" table (all are in CSV)
 
 email:
   subject_prefix: "[CVE Intel]"

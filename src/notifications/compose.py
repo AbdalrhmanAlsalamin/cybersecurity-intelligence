@@ -73,11 +73,12 @@ def compose_daily(s: dict, repo: str | None, sha: str | None, prefix: str, max_r
     ch = get(d.get("crit_high", []))
     upd = d.get("important_updates", {})
     links = {
-        "Daily report": _link(repo, sha, d.get("md")), "New CVEs (CSV)": _link(repo, sha, d.get("csv")),
-        "Dashboard": _link(repo, sha, s.get("dashboard")), "Master database": _link(repo, sha, "data/master-cves.json"),
+        "Today's update log": _link(repo, sha, d.get("md")),
+        "Browse all CVEs by month and day": _link(repo, sha, s.get("index")),
+        "Master database": _link(repo, sha, "data/master-cves.json"),
     }
     if s.get("monthly"):
-        links["Monthly report (Markdown)"] = _link(repo, sha, s["monthly"].get("md"))
+        links["Monthly report"] = _link(repo, sha, s["monthly"].get("md"))
         links["Monthly report (CSV)"] = _link(repo, sha, s["monthly"].get("csv"))
     n_new = len(d.get("new", []))
     subject = (f"{prefix} {s['local_date']}: {n_new} new CVEs, {len(d.get('crit_high', []))} Critical/High, "

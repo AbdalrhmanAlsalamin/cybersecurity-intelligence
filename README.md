@@ -4,10 +4,9 @@ Automated, de-duplicated CVE intelligence built with Python and GitHub Actions.
 
 Every day at **09:00 Asia/Amman** the workflow collects new and updated vulnerabilities from authoritative sources, merges everything it learns about each CVE into **one record**, flags CVEs that several independent sources are talking about, updates the database and reports in this repository, commits them, and then emails a summary. Monthly archives (Markdown and CSV) are kept for every calendar month.
 
-- **Daily CVE tables (view on GitHub, no download):** [`reports/daily-cves/`](reports/daily-cves/README.md), with one table per NVD publication day
-- **Dashboard:** [`reports/dashboard.md`](reports/dashboard.md) (complete table as a download: [`reports/dashboard.csv`](reports/dashboard.csv))
-- **Monthly archives:** [`reports/monthly/README.md`](reports/monthly/README.md), for example `reports/2026/11-November/`
-- **Master database:** [`data/master-cves.json`](data/master-cves.json)
+## 👉 [Browse the CVEs](reports/README.md)
+
+Open [`reports/README.md`](reports/README.md) and click a month to drop down its days. Click a day to see every CVE published that day, grouped into Critical / High / Medium / Low drop-downs. Each month also has a monthly report built from its daily data, plus a CSV download. Only CVEs published on or after **2026-11-01** are stored and shown.
 
 ---
 
@@ -78,7 +77,7 @@ Unofficial or paid sources (VulnCheck KEV, Shodan, commercial threat-intel feeds
   - `GHSA-…`: a reviewed advisory without a CVE. It merges automatically into the CVE record when GitHub later links a CVE (alias).
   - `CVE-…` ids seen in news or exploit feeds that NVD doesn't know yet. These are promoted into the main table, with all their evidence, when NVD publishes the CVE.
   - `NEWS-…`: zero-day or exploitation news with no identifier, grouped by story. These are **never** fuzzy-merged into a confirmed CVE, and they expire from the report after 30 days without activity.
-- **Older CVEs** (published before `tracking_start`) are only added when they show strong new activity within the run window: added to CISA KEV, vendor-confirmed exploitation, or a newly published Exploit-DB exploit. The record shows why it was adopted.
+- **Older CVEs** (published before `tracking_start`, 2026-11-01) are never stored or shown, even when NVD modifies them or they are added to CISA KEV. To track such activity anyway, set `correlation.adopt_on` in `config/settings.yaml` (for example `[kev]`).
 - **Rejected CVEs** are never added. If a tracked CVE is later rejected, it stays in the database marked as rejected and is excluded from reports.
 
 ## Repository layout
@@ -94,20 +93,18 @@ cybersecurity-intelligence/
 ├── data/
 │   ├── master-cves.json       # master index: exactly one entry per CVE + GHSA alias map
 │   ├── cves/YYYY-MM/DD.json   # full records, one shard per publication day (one record per line)
+│   │                          # (monthly report status is kept in state.json)
 │   ├── unverified.json        # unconfirmed disclosures
 │   ├── state.json             # last successful window, last finalised month, pending lookups
 │   └── reference/cwe-names.json
 ├── reports/
-│   ├── dashboard.md / dashboard.csv
-│   ├── daily-cves/README.md   # index of days → one table page per publication day (displayed on GitHub)
-│   ├── daily-cves/YYYY/MM/YYYY-MM-DD.md (busy days split into -part2, -part3… to stay displayable)
-│   ├── daily/YYYY/MM/YYYY-MM-DD.md (+ -new-cves.csv)   # what changed in each run
-│   ├── monthly/README.md      # index of all monthly archives
-│   └── YYYY/MM-Month/
-│       ├── CVE-Report-YYYY-MM.md
-│       ├── CVE-Report-YYYY-MM.csv
-│       ├── CVE-Report-YYYY-MM.meta.json   # status: interim | final
-│       └── history/                       # earlier versions, never deleted
+│   ├── README.md              # start page: one drop-down per month listing its days
+│   ├── YYYY/MM-Month/
+│   │   ├── README.md          # monthly report (built from the month's daily CVE data)
+│   │   ├── YYYY-MM-DD.md      # all CVEs published that day, drop-down per severity (busy days: -part2, -part3…)
+│   │   ├── CVE-Report-YYYY-MM.csv   # whole month as a download
+│   │   └── history/           # only if a FINAL report was regenerated with force
+│   └── updates/YYYY-MM-DD.md  # what each daily run added or changed
 ├── .github/workflows/cve-intelligence.yml
 ├── src/
 │   ├── main.py, pipeline.py
@@ -116,7 +113,7 @@ cybersecurity-intelligence/
 │   ├── data_sources/   plugin base classes + registry
 │   ├── collectors/     one module per source
 │   ├── processing/     normalisation, correlation/dedup, storage, validation
-│   ├── reporting/      tables, daily/monthly/dashboard builders, CSV export
+│   ├── reporting/      tables, day pages, monthly report, start page, CSV export
 │   └── notifications/  email composition + SMTP
 └── tests/              offline end-to-end and unit tests (run on every workflow run)
 ```
@@ -158,9 +155,9 @@ Add these under **Settings → Secrets and variables → Actions → New reposit
 - start_date: `2026-11-01`
 - end_date: `2026-11-30`
 
-This collects every CVE published in that range, enriches each one, and writes `reports/2026/11-November/CVE-Report-2026-11.{md,csv}` plus the dashboard. It then commits and pushes, and emails the monthly summary.
+This collects every CVE published in that range and enriches each one. It then writes the day pages, the monthly report (`reports/2026/11-November/README.md`) and its CSV, commits and pushes, and emails the monthly summary.
 
-If you run it before the month has ended, the report is marked **INTERIM** and refreshed by each daily run. On the first daily run of the next month it is **finalised**. The interim copy is preserved in `history/`.
+If you run it before the month has ended, the report is marked **in progress** and refreshed by each daily run. On the first daily run of the next month it is **finalised**.
 
 ### 5. Daily operation
 
@@ -193,7 +190,7 @@ python -m src.main run --mode daily --sources nvd,cisa_kev   # run a subset of s
 
 ## Reports and emails
 
-**Viewing on GitHub.** GitHub only displays Markdown and CSV files as formatted pages or tables when they are small (roughly 512 KB). A month of CVEs is about 15 MB, so the full tables are published as **one page per publication day** under [`reports/daily-cves/`](reports/daily-cves/README.md). Each page stays under 400 KB, and busy days are split into parts. The dashboard and monthly reports link to these pages. The monthly CSV files remain the complete downloadable archive.
+**Viewing on GitHub.** GitHub only displays Markdown files as formatted pages when they are small (roughly 512 KB), and a month of CVEs is about 15 MB. So each publication day gets its own page, kept under 400 KB; very busy days are split into parts. Pages use collapsible drop-downs (`<details>`): months on the start page, severities on each day page. The monthly CSV is the complete downloadable archive.
 
 Every CVE table has these columns, sorted by severity and then by newest publication date:
 
@@ -211,7 +208,7 @@ Every CVE table has these columns, sorted by severity and then by newest publica
   - *No public exploit found*: none in the monitored sources
 - **Zero-day indicator** is set only when a source explicitly says so (Microsoft's "Exploited/Publicly disclosed" flags at release, or articles calling it a zero-day). The evidence is stored in the record.
 
-**Daily email** (sent only after the commit is pushed): new CVEs; Critical/High; exploitation, zero-day and KEV alerts; multiple-source alerts; important updates (CVSS changes, KEV additions, new exploits, EPSS jumps ≥ 0.10, new exploitation evidence); links to the report, CSV, dashboard and database at the exact commit.
+**Daily email** (sent only after the commit is pushed): new CVEs; Critical/High; exploitation, zero-day and KEV alerts; multiple-source alerts; important updates (CVSS changes, KEV additions, new exploits, EPSS jumps ≥ 0.10, new exploitation evidence); links to the day's update log, the CVE browser and the database at the exact commit.
 
 **Monthly email** (when a month is finalised, and after a backfill): totals, Critical/High/Medium/Low counts, important vulnerabilities, multiple-source alerts, links to the Markdown and CSV archives, and the repository link.
 

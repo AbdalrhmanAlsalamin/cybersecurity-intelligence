@@ -16,7 +16,7 @@ from src.notifications.compose import brief
 from src.processing.correlate import Correlator
 from src.processing.store import Database
 from src.processing.validate import validate_all
-from src.reporting.builders import (ReportExistsError, build_daily, build_dashboard, build_day_pages, build_monthly,
+from src.reporting.builders import (ReportExistsError, build_daily, build_day_pages, build_index, build_monthly,
                                     monthly_paths)
 
 log = logging.getLogger("cvi.pipeline")
@@ -76,8 +76,11 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
 
     stage("load-database")
     db = Database(settings.data_dir).load()
+    purged = db.purge_before(str(settings.get("tracking_start", "2026-11-01"))[:10])
+    if purged:
+        log.info("Removed %d CVEs published before tracking_start (not displayed or stored)", purged)
     summary: dict[str, Any] = {"mode": mode, "local_date": local_day.isoformat(), "started_at": iso(now),
-                               "errors": [], "source_stats": {}, "daily": None, "monthly": None, "dashboard": None}
+                               "errors": [], "source_stats": {}, "daily": None, "monthly": None, "index": None}
     corr = Correlator(db, settings, now)
     nvd_ok = True
 
@@ -182,8 +185,8 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
     elif mode == "monthly":
         y, m = month or previous_month(now.date())
         summary["monthly"] = _finalize(settings, db, y, m, force_monthly)
-    summary["dashboard"] = build_dashboard(settings, db)
-    summary["day_pages"] = len(build_day_pages(settings, db))
+    summary["day_pages"] = len(build_day_pages(settings, db))   # all days: later updates to a CVE refresh its row
+    summary["index"] = build_index(settings, db)
 
     stage("save-database")
     if mode in ("daily", "backfill"):
