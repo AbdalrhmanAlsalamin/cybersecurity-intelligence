@@ -115,7 +115,10 @@ def run(settings: Settings, mode: str, start: date | None = None, end: date | No
         for key, res in results.items():
             corr.apply_evidence(res.evidence)
         lookup = (lambda ids: nvd.lookup(ctx, ids)) if nvd else None
-        corr.resolve_pending(lookup, int(settings.get("correlation.max_nvd_lookups_per_run", 150)))
+        import os
+        max_lookups = int(settings.get("correlation.max_nvd_lookups_per_run_with_key", 1000) if os.environ.get("NVD_API_KEY")
+                          else settings.get("correlation.max_nvd_lookups_per_run", 150))
+        corr.resolve_pending(lookup, max_lookups)
         corr.expire_unverified()
         corr.prune_aliases()
 

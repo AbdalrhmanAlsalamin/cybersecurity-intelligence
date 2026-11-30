@@ -92,7 +92,7 @@ cybersecurity-intelligence/
 │   └── sources.yaml           # source registry (enable/disable/add sources here)
 ├── data/
 │   ├── master-cves.json       # master index: exactly one entry per CVE + GHSA alias map
-│   ├── cves/YYYY-MM.json      # full records, one shard per publication month (one record per line)
+│   ├── cves/YYYY-MM/DD.json   # full records, one shard per publication day (one record per line)
 │   ├── unverified.json        # unconfirmed disclosures
 │   ├── state.json             # last successful window, last finalised month, pending lookups
 │   └── reference/cwe-names.json
@@ -118,7 +118,7 @@ cybersecurity-intelligence/
 └── tests/              offline end-to-end and unit tests (run on every workflow run)
 ```
 
-**Why the database is sharded:** a single JSON file holding every record would pass GitHub's 100 MB file limit within about a year. `master-cves.json` is still the single index of which CVEs exist. Each full record lives in exactly one monthly shard, chosen by its publication month, which never changes.
+**Why the database is sharded:** NVD now publishes about 15,000+ CVEs a month (November 2026: 16,267), which is roughly 40 MB of full records per month. A single file would pass GitHub's 100 MB file limit within weeks. `master-cves.json` is still the single index of which CVEs exist. Each full record lives in exactly one daily shard (about 1–2 MB), chosen by its publication date, which never changes.
 
 ## Setup
 

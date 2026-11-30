@@ -23,7 +23,8 @@ daily:
 correlation:
   attention_threshold: 3        # independent sources needed for "ATTENTION – Multiple Sources"
   title_similarity_threshold: 0.82  # Jaccard similarity above which two articles are treated as the same story (syndication)
-  max_nvd_lookups_per_run: 150  # unknown CVE IDs seen in news/exploit feeds resolved against NVD per run
+  max_nvd_lookups_per_run: 150           # unknown CVE ids (from news/exploit feeds) resolved against NVD per run, no API key
+  max_nvd_lookups_per_run_with_key: 1000 # same, when NVD_API_KEY is set (10x higher rate limit)
   adopt_on:                     # evidence that pulls an OLDER (pre-tracking_start) CVE into the database
     - kev
     - vendor_exploited

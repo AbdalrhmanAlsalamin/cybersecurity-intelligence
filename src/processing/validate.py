@@ -20,18 +20,19 @@ def validate_database(data_dir: Path) -> list[str]:
     index = json.loads(idx_path.read_text(encoding="utf-8"))
     idx_ids = set(index.get("cves", {}))
     seen: dict[str, str] = {}
-    for shard in sorted((data_dir / "cves").glob("*.json")):
-        recs = json.loads(shard.read_text(encoding="utf-8")).get("records", {})
+    for shard_path in sorted((data_dir / "cves").rglob("*.json")):
+        recs = json.loads(shard_path.read_text(encoding="utf-8")).get("records", {})
+        shard = shard_path.relative_to(data_dir / "cves").with_suffix("")
         for cid, rec in recs.items():
             if cid in seen:
-                problems.append(f"{cid} stored twice ({seen[cid]} and {shard.name})")
-            seen[cid] = shard.name
+                problems.append(f"{cid} stored twice ({seen[cid]} and {shard})")
+            seen[cid] = str(shard)
             if rec.get("id") != cid:
-                problems.append(f"{shard.name}: key {cid} != record id {rec.get('id')}")
+                problems.append(f"{shard}: key {cid} != record id {rec.get('id')}")
             if not is_valid_cve(cid):
-                problems.append(f"Invalid CVE id {cid!r} in {shard.name}")
-            if index["cves"].get(cid, {}).get("shard") and f"{index['cves'][cid]['shard']}.json" != shard.name:
-                problems.append(f"{cid}: index says shard {index['cves'][cid]['shard']}, found in {shard.name}")
+                problems.append(f"Invalid CVE id {cid!r} in {shard}")
+            if index["cves"].get(cid, {}).get("shard") and index["cves"][cid]["shard"] != shard.as_posix():
+                problems.append(f"{cid}: index says shard {index['cves'][cid]['shard']}, found in {shard}")
             for d in ("published", "last_modified"):
                 v = rec.get(d)
                 if v and not re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$", v):
