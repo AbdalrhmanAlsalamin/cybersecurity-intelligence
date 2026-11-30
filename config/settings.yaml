@@ -1,0 +1,54 @@
+# Global settings for the Cybersecurity Vulnerability Intelligence Platform.
+# Secrets are NEVER stored here; they come from environment variables
+# (GitHub Actions Secrets). See .env.example.
+
+timezone: Asia/Amman          # Local timezone used for "today", schedule guard and report dates
+daily_run_local_time: "09:00" # Documented run time; the workflow cron + guard enforce it
+
+# CVEs published on/after this date (UTC) are tracked automatically.
+# Older CVEs are only "adopted" into the database when they show strong
+# signals (see correlation.adopt_on).
+tracking_start: "2026-11-01"
+
+paths:
+  data_dir: data
+  reports_dir: reports
+  run_dir: .run               # scratch output for the notification step (git-ignored)
+
+daily:
+  bootstrap_lookback_hours: 26  # used when no previous run is recorded
+  overlap_hours: 2              # re-scan this much of the previous window to avoid gaps
+  max_window_days: 30           # safety cap for a catch-up run after a long outage
+
+correlation:
+  attention_threshold: 3        # independent sources needed for "ATTENTION – Multiple Sources"
+  title_similarity_threshold: 0.82  # Jaccard similarity above which two articles are treated as the same story (syndication)
+  max_nvd_lookups_per_run: 150  # unknown CVE IDs seen in news/exploit feeds resolved against NVD per run
+  adopt_on:                     # evidence that pulls an OLDER (pre-tracking_start) CVE into the database
+    - kev
+    - vendor_exploited
+    - exploit
+  # Domains that republish other outlets' content. Articles from the key are
+  # attributed to the value organisation (so mirrors never inflate source counts).
+  mirror_domains:
+    feeds.feedburner.com: thehackernews.com
+    feedproxy.google.com: thehackernews.com
+    thehackernews.blogspot.com: thehackernews.com
+    nvd.nist.gov: nvd
+    cve.org: cve.org
+    www.cve.org: cve.org
+    cve.mitre.org: cve.org
+
+enrichment:
+  epss_refresh_days: 120        # refresh EPSS for CVEs published within this many days (plus all KEV/attention CVEs)
+  epss_api_batch: 100
+  article_fetch_limit: 60       # max news articles fetched in full per run (to find CVE IDs not in RSS summaries)
+
+reports:
+  dashboard_days: 30            # dashboard shows CVEs published in the last N days + all KEV/attention CVEs
+  description_max_chars: 220
+  daily_table_limit: 300        # cap rows in the daily email/report "new CVEs" table (all are in CSV)
+
+email:
+  subject_prefix: "[CVE Intel]"
+  max_rows_in_email: 40

@@ -1,0 +1,196 @@
+# Data source registry.
+#
+# Every source is a plugin. To add a new source you normally only edit this file:
+#   * A new RSS/Atom feed  -> add an entry with `type: rss` (no code needed).
+#   * A brand new kind of source -> write a class that subclasses
+#     src.data_sources.base.BaseCollector and reference it with `class:`
+#     (dotted path), e.g. `class: mypackage.my_module:MyCollector`.
+#
+# Common keys:
+#   enabled      true/false
+#   type         built-in collector type (see src/data_sources/registry.py) OR use `class:`
+#   org          stable organisation id used for INDEPENDENT source counting.
+#                Two feeds with the same org count as ONE source.
+#   org_name     display name
+#   kind         official | government | vendor | advisory | exploit | research | news | community | enrichment
+#   requires     environment variable(s) the source needs (source is skipped if missing)
+#
+# Reliability notes are in README.md ("Data sources").
+
+sources:
+  # ---------------------------------------------------------------- official
+  nvd:
+    enabled: true
+    type: nvd
+    org: nvd
+    org_name: NIST National Vulnerability Database
+    kind: official
+    url: https://services.nvd.nist.gov/rest/json/cves/2.0
+    optional_env: NVD_API_KEY          # optional; raises rate limit from 5 to 50 requests / 30 s
+    results_per_page: 2000
+
+  # ------------------------------------------------------- government / KEV
+  cisa_kev:
+    enabled: true
+    type: cisa_kev
+    org: cisa
+    org_name: CISA Known Exploited Vulnerabilities
+    kind: government
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+
+  cisa_advisories:
+    enabled: true
+    type: rss
+    org: cisa
+    org_name: CISA Cybersecurity Advisories
+    kind: government
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+    fetch_articles: true
+
+  # ------------------------------------------------------------- enrichment
+  epss:
+    enabled: true
+    type: epss
+    org: first-epss
+    org_name: FIRST EPSS
+    kind: enrichment                   # enrichment never counts as a "reporting source"
+    api_url: https://api.first.org/data/v1/epss
+    bulk_urls:
+      - https://epss.empiricalsecurity.com/epss_scores-current.csv.gz
+      - https://epss.cyentia.com/epss_scores-current.csv.gz
+
+  cwe_catalog:
+    enabled: true
+    type: cwe
+    org: mitre-cwe
+    org_name: MITRE CWE
+    kind: enrichment
+    url: https://cwe.mitre.org/data/csv/1000.csv.zip
+    refresh_days: 30
+
+  # ------------------------------------------------- advisories / open source
+  github_advisories:
+    enabled: true
+    type: ghsa
+    org: github-advisory
+    org_name: GitHub Advisory Database
+    kind: advisory
+    url: https://api.github.com/advisories
+    optional_env: GITHUB_TOKEN         # provided automatically in GitHub Actions
+
+  # ------------------------------------------------------- vendor advisories
+  microsoft_msrc:
+    enabled: true
+    type: msrc
+    org: microsoft
+    org_name: Microsoft Security Response Center
+    kind: vendor
+    url: https://api.msrc.microsoft.com/cvrf/v3.0
+
+  zdi_published:
+    enabled: true
+    type: rss
+    org: zerodayinitiative
+    org_name: Trend Micro Zero Day Initiative
+    kind: research
+    url: https://www.zerodayinitiative.com/rss/published/
+    fetch_articles: false
+
+  # ----------------------------------------------------- exploit databases
+  exploitdb:
+    enabled: true
+    type: exploitdb
+    org: exploit-db
+    org_name: Exploit-DB (OffSec)
+    kind: exploit
+    url: https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv
+
+  metasploit:
+    enabled: true
+    type: metasploit
+    org: rapid7-metasploit
+    org_name: Metasploit Framework
+    kind: exploit
+    url: https://raw.githubusercontent.com/rapid7/metasploit-framework/master/db/modules_metadata_base.json
+
+  nuclei_templates:
+    enabled: true
+    type: nuclei
+    org: projectdiscovery
+    org_name: ProjectDiscovery Nuclei Templates
+    kind: exploit
+    url: https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/cves.json
+
+  # -------------------------------------------------------------------- news
+  the_hacker_news:
+    enabled: true
+    type: rss
+    org: thehackernews.com
+    org_name: The Hacker News
+    kind: news
+    url: https://feeds.feedburner.com/TheHackersNews
+    fetch_articles: true
+
+  bleepingcomputer:
+    enabled: true
+    type: rss
+    org: bleepingcomputer.com
+    org_name: BleepingComputer
+    kind: news
+    url: https://www.bleepingcomputer.com/feed/
+    fetch_articles: true
+
+  securityweek:
+    enabled: true
+    type: rss
+    org: securityweek.com
+    org_name: SecurityWeek
+    kind: news
+    url: https://www.securityweek.com/feed/
+    fetch_articles: true
+
+  dark_reading:
+    enabled: true
+    type: rss
+    org: darkreading.com
+    org_name: Dark Reading
+    kind: news
+    url: https://www.darkreading.com/rss.xml
+    fetch_articles: true
+
+  krebs:
+    enabled: true
+    type: rss
+    org: krebsonsecurity.com
+    org_name: Krebs on Security
+    kind: news
+    url: https://krebsonsecurity.com/feed/
+    fetch_articles: false
+
+  sans_isc:
+    enabled: true
+    type: rss
+    org: isc.sans.edu
+    org_name: SANS Internet Storm Center
+    kind: research
+    url: https://isc.sans.edu/rssfeed_full.xml
+    fetch_articles: false
+
+  # --------------------------------------------------------------- community
+  hacker_news:
+    enabled: true
+    type: hackernews
+    org: hacker-news
+    org_name: Hacker News (Y Combinator)
+    kind: community
+    url: https://hn.algolia.com/api/v1/search_by_date
+    queries: ["CVE", "zero-day", "0day", "vulnerability exploited"]
+
+  reddit_netsec:
+    enabled: false                     # Reddit often blocks datacenter IPs; enable if it works for you
+    type: rss
+    org: reddit-netsec
+    org_name: Reddit r/netsec
+    kind: community
+    url: https://www.reddit.com/r/netsec/.rss
+    fetch_articles: false
